@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MAA Full Auto</title>
+  <meta name="description" content="面向《明日方舟》简中官服的多账号日程调度工具，支持共享模拟器、基建复核与自动作战。">
+  <link rel="icon" href="./icon.png">
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.7 system-ui,sans-serif; background: #10171e; color:#edf4fc; --muted:#b3c2d0; --accent:#65ddc5; --rule:#364451 }
+    * { box-sizing:border-box }
+    body { margin:0 }
+    main { width:min(44rem,88%); margin:auto; padding:clamp(3rem,13vh,8rem) 0 4rem }
+    img { width:4.5rem; height:4.5rem }
+    h1 { font-size:clamp(2.2rem,8vw,4rem); line-height:1.12; letter-spacing:-.04em; margin:1.3rem 0 1rem }
+    p { color:var(--muted); font-size:1.1rem; max-width:33em }
+    nav { margin:3rem 0 2rem; border-top:1px solid var(--rule) }
+    a { color:inherit; text-decoration:none; display:grid; grid-template-columns:1fr auto; align-items:center; padding:1rem .1rem; border-bottom:1px solid var(--rule) }
+    a:hover, a:focus-visible { color:var(--accent) }
+    a::after { content:"↗"; color:var(--accent); font-size:1.35rem }
+    small { display:block; color:var(--muted) }
+    @media (prefers-color-scheme:light) {
+      :root { background:#f5f8fa; color:#192936; --muted:#4a606e; --accent:#027c69; --rule:#c5d3dc }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="./icon.png" alt="" width="72" height="72">
+    <h1>MAA Full Auto</h1>
+    <p>用一份 MaaCore 管理多个《明日方舟》账号。按你安排的日程换班、复核基建和刷理智，多个账号可以共用一台模拟器。</p>
+    <nav aria-label="项目与资源">
+      <a href="https://github.com/MaaFullAuto/mfa"><span><strong>主程序与使用说明</strong><small>Windows x64 · MuMu 12 · 简中官服</small></span></a>
+      <a href="https://github.com/MaaFullAuto/skland-api"><span><strong>森空岛 Python 客户端</strong><small>认证、角色查询、玩家快照和签到</small></span></a>
+      <a href="./navigation.json"><span><strong>活动导航映射</strong><small>供后台读取的 navigation.json</small></span></a>
+    </nav>
+    <small>非官方开源项目，与游戏运营方无隶属关系。</small>
+  </main>
+</body>
+</html>
